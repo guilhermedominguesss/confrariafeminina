@@ -1,0 +1,20 @@
+{
+  "name": "confraria-feminina-landing",
+  "version": "1.0.0",
+  "description": "Landing page de vendas da Confraria Feminina — um movimento Superin",
+  "private": true,
+  "main": "index.html",
+  "scripts": {
+    "start": "serve -l 3000 .",
+    "dev": "serve -l 3000 ."
+  },
+  "keywords": [
+    "landing-page",
+    "confraria-feminina",
+    "superin"
+  ],
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
